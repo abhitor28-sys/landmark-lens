@@ -1,0 +1,9 @@
+{
+  "name": "Landmark Lens",
+  "description": "An AI-powered photo tourism guide that identifies landmarks, fetches their history, and narrates it to you.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
